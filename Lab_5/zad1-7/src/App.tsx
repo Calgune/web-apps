@@ -17,7 +17,6 @@ import Odliczanie from "./components/efekty/Odliczanie";
 import Komentarze from "./components/produkty/Komentarze";
 import Formularz from "./components/formularze/Formularz";
 
-
 function App() {
   return (
     <div style={{ padding: "20px", fontFamily: "Arial" }}>
