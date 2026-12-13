@@ -1,68 +1,109 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Megadeth fan page – contact form." />
+    <meta name="theme-color" content="#f5a524" />
+    <title>Megadeth – Contact</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☢️</text></svg>" />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
 
-  <div class="header">
-    <div class="logo-and-time">
-      <div class="rect1"></div>
-      <div class="logo"><img src="images/logo1.png" alt="logo"/></div>
-      <div id="clock-container">
-        <div id="clock" style="color: white">00:00:00</div>
-      </div>
-    </div>
-  </div>
-  
-  <div class="jet-vic">
-    <nav class="navbar">
-      <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li id="taken-li"><a  href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    
+  <body class="theme-jet" data-page="contact">
+    <a class="skip-link" href="#contact-form">Skip to content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    </div>
-    <div id = "wrapper-container">
+    <header class="topbar" id="topbar">
+      <button class="nuke" id="nuke" type="button" title="Do NOT press" aria-label="Do not press this button">
+        <img src="images/nuke.png" alt="" />
+      </button>
 
-      <div class="wrapper">
-        <form id="send-email" onsubmit="return validateForm()">
-          <h1>Contact <menu></menu></h1>
-          <div style="display: flex">
-            <div class="input-box-email">
-              <input id="email" type="text" placeholder="Email" />
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <button class="clock" id="clock" type="button" title="Local time">00:00:00</button>
+
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero hero--contact">
+        <div class="hero__bg hero__bg--top" style="background-image: url(images/background_jet.jpg)"></div>
+        <div class="hero__shade"></div>
+
+        <div class="contact">
+          <div class="contact__intro">
+            <div class="glitch" style="--logo: url(images/logo1.png)">
+              <img class="hero__logo" src="images/logo1.png" alt="Megadeth" />
             </div>
-  
-            <div class="input-box-topic">
-              <input id="topic" list="cells" , placeholder="Topic" />
+            <h1 class="page-title">Contact</h1>
+            <p class="hero__sub">Questions, feedback or a riff you want to share? Fire away.</p>
+          </div>
+
+          <div class="card" id="contact-card">
+            <form id="contact-form" class="form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="email">Email</label>
+                  <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" aria-describedby="email-error" />
+                  <small class="field__error" id="email-error" aria-live="polite"></small>
+                </div>
+
+                <div class="field">
+                  <label for="topic">Topic</label>
+                  <input id="topic" name="topic" list="topics" placeholder="Pick or type a topic" autocomplete="off" aria-describedby="topic-error" />
+                  <small class="field__error" id="topic-error" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="7" maxlength="1000" placeholder="Write at least 10 characters..." aria-describedby="message-error message-counter"></textarea>
+                <div class="field__meta">
+                  <small class="field__error" id="message-error" aria-live="polite"></small>
+                  <small class="field__counter" id="message-counter">0 / 1000</small>
+                </div>
+              </div>
+
+              <datalist id="topics">
+                <option value="Question about Megadeth’s lineup changes over the years"></option>
+                <option value="Issue with playing videos on your site"></option>
+                <option value="Request for more photos or videos from the Rust in Peace era"></option>
+                <option value="Feedback about your Megadeth history page"></option>
+              </datalist>
+
+              <button type="submit" class="btn btn--primary btn--block" id="send-btn">
+                <span class="btn__label">Send message</span>
+                <span class="btn__spinner" aria-hidden="true"></span>
+              </button>
+            </form>
+
+            <div class="sent" id="sent" hidden>
+              <div class="sent__icon" aria-hidden="true">🚀</div>
+              <h2>Message launched!</h2>
+              <p id="sent-text">Thanks for writing. Stay heavy. 🤘</p>
+              <button type="button" class="btn btn--ghost" id="send-another">Send another one</button>
             </div>
           </div>
-  
-          <div  class="contents">
-            <textarea id="message" placeholder="Message"></textarea>
-          </div>
-  
-          <datalist id="cells">
-            <option
-              value="Question about Megadeth’s lineup changes over the years"
-            ></option>
-            <option value="Issue with playing videos on your site"></option>
-            <option
-              value="Request for more photos or videos from the Rust in Peace era"
-            ></option>
-            <option value="Feedback about your Megadeth history page"></option>
-          </datalist>
-  
-          <button type="submit" class="btn">Send</button>
-        </form>
-      </div>
-    </div>
+        </div>
+      </section>
 
-    <footer>Paweł Pochwalski</footer>
+      <footer class="footer">
+        <img class="footer__logo" src="images/logo1.png" alt="" />
+        <p>Fan page by Paweł Pochwalski · <span id="year">2026</span></p>
+        <button class="secrets-btn" id="secrets-btn" type="button">
+          <span aria-hidden="true">💀</span> <span id="secrets-count">0/10</span> secrets found
+        </button>
+      </footer>
+    </main>
+
     <script src="index.js"></script>
   </body>
 </html>

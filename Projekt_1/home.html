@@ -1,149 +1,235 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Megadeth fan page – a short history of the thrash metal legend, with track previews." />
+    <meta name="theme-color" content="#ff5a1f" />
+    <title>Megadeth – Thrash Metal Legend</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☢️</text></svg>" />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
 
-  <body>
-    <main>
-      <div class="red-vic">
-        <div class="logo-and-time">
-          <div id="nuke" class="rect1">
-            <img src="images/nuke.png" alt="nuke" />
+  <body class="theme-red" data-page="home">
+    <a class="skip-link" href="#story">Skip to content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="topbar" id="topbar">
+      <button class="nuke" id="nuke" type="button" title="Do NOT press" aria-label="Do not press this button">
+        <img src="images/nuke.png" alt="" />
+      </button>
+
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <a href="home.html" aria-current="page">Home</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="clock" id="clock" type="button" title="Local time">00:00:00</button>
+
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero hero--full">
+        <div class="hero__bg" style="background-image: url(images/background_red.jpg)"></div>
+        <div class="hero__shade"></div>
+
+        <div class="hero__content">
+          <div class="glitch" style="--logo: url(images/logo2.png)">
+            <img class="hero__logo hero__logo--dark" src="images/logo2.png" alt="Megadeth" />
           </div>
-          <div id="logo" class="logo">
-            <img src="images/logo2.png" alt="logo" />
-          </div>
-          <div id="clock-container">
-            <div id="clock" style="color: black">00:00:00</div>
-          </div>
+          <p class="hero__tagline">
+            <span id="typewriter" data-text="Peace sells... but who's buying?">Peace sells... but who's buying?</span><span class="caret" aria-hidden="true"></span>
+          </p>
+          <a class="btn btn--ghost" href="#story">Enter the story</a>
         </div>
-        <nav class="navbar">
-          <ul>
-            <li id="taken-li"><a href="home.html">Home</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
+
+        <a class="scroll-cue" href="#story" aria-label="Scroll down"><span></span></a>
+      </section>
+
+      <section class="stats" id="story" aria-label="Megadeth in numbers">
+        <div class="stat reveal">
+          <span class="stat__num" data-count="1983">1983</span>
+          <span class="stat__label">Founded in Los Angeles</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="50" data-suffix="M+">50M+</span>
+          <span class="stat__label">Records sold worldwide</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="12">12</span>
+          <span class="stat__label">Grammy nominations</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__num" data-count="1">1</span>
+          <span class="stat__label">Grammy win (2017)</span>
+        </div>
+      </section>
+
+      <div class="timeline">
+        <article class="era reveal" data-year="1983">
+          <div class="era__text">
+            <span class="era__year">1983</span>
+            <h2>Megadeth – Thrash metal legend</h2>
+            <p>
+              Megadeth is one of the most influential and enduring bands in the
+              history of heavy metal. Formed in 1983 by guitarist and vocalist
+              Dave Mustaine after his departure from Metallica, Megadeth became
+              one of the pioneers of thrash metal, alongside bands like Slayer,
+              Anthrax, and Metallica.
+            </p>
+            <p>
+              To get a sense of the band’s distinctive sound and emotional depth,
+              listen to a fragment of one of their iconic tracks — “In My Darkest
+              Hour.”
+            </p>
+            <div class="player" data-title="In My Darkest Hour" data-album="So Far, So Good... So What! · 1988">
+              <audio controls preload="none" src="music/Darkest.mp3"></audio>
+            </div>
+          </div>
+          <figure class="era__img">
+            <img src="images/band1.jpg" alt="Megadeth line-up in the mid-1980s" loading="lazy" />
+            <figcaption>The early years</figcaption>
+          </figure>
+        </article>
+
+        <article class="era reveal" data-year="1990">
+          <div class="era__text">
+            <span class="era__year">1990</span>
+            <h2>Musical Style and Legacy</h2>
+            <p>
+              Known for their fast, complex guitar riffs, politically charged
+              lyrics, and technical precision, Megadeth helped shape the sound of
+              modern metal. Their 1990 album <em>Rust in Peace</em> is considered a
+              masterpiece of the genre, featuring iconic tracks like “Holy Wars...
+              The Punishment Due” and “Hangar 18.”
+            </p>
+            <p>
+              To experience the intensity and technical mastery that define this
+              era, listen to a fragment of “Holy Wars... The Punishment Due.”
+            </p>
+            <div class="player" data-title="Holy Wars... The Punishment Due" data-album="Rust in Peace · 1990">
+              <audio controls preload="none" src="music/Holywars.mp3"></audio>
+            </div>
+          </div>
+          <figure class="era__img">
+            <img src="images/band2.jpg" alt="Megadeth in the Rust in Peace era" loading="lazy" />
+            <figcaption>The Rust in Peace line-up</figcaption>
+          </figure>
+        </article>
+
+        <article class="era reveal" data-year="1992">
+          <div class="era__text">
+            <span class="era__year">1992</span>
+            <h2>Countdown to Extinction – Power with Purpose</h2>
+            <p>
+              The 1992 release <em>Countdown to Extinction</em> became one of
+              Megadeth’s biggest commercial successes. With its sharp production
+              and thought-provoking lyrics about war, politics, and the
+              environment, the album solidified their place in mainstream metal
+              history.
+            </p>
+            <p>
+              To experience the energy and message behind this era, listen to a
+              piece of “Symphony of Destruction.”
+            </p>
+            <div class="player" data-title="Symphony of Destruction" data-album="Countdown to Extinction · 1992">
+              <audio controls preload="none" src="music/Symphony.mp3"></audio>
+            </div>
+          </div>
+          <figure class="era__img">
+            <img src="images/band5.jpg" alt="Megadeth in the early 1990s" loading="lazy" />
+            <figcaption>Countdown to Extinction era</figcaption>
+          </figure>
+        </article>
+
+        <article class="era reveal" data-year="1994">
+          <div class="era__text">
+            <span class="era__year">1994</span>
+            <h2>Youthanasia – A More Melodic Turn</h2>
+            <p>
+              Released in 1994, <em>Youthanasia</em> marked a shift toward a more
+              melodic and accessible sound while keeping Megadeth’s signature
+              heaviness intact. The album explored darker themes of social decay
+              and personal struggle, showing the band’s ability to evolve without
+              losing its edge.
+            </p>
+            <p>
+              To hear this balance between aggression and melody, listen to a
+              fragment of “À Tout le Monde.”
+            </p>
+            <div class="player" data-title="À Tout le Monde" data-album="Youthanasia · 1994">
+              <audio controls preload="none" src="music/Monde.mp3"></audio>
+            </div>
+          </div>
+          <figure class="era__img">
+            <img src="images/band4.jpg" alt="Megadeth in the mid-1990s" loading="lazy" />
+            <figcaption>Youthanasia era</figcaption>
+          </figure>
+        </article>
+
+        <article class="era reveal" data-year="2016">
+          <div class="era__text">
+            <span class="era__year">2016</span>
+            <h2>Dystopia – A Return to Form</h2>
+            <p>
+              With <em>Dystopia</em> (2016), Megadeth returned to their thrash
+              metal roots, blending technical precision with modern production.
+              The album was praised for its intensity and earned the band their
+              first Grammy Award.
+            </p>
+            <p>
+              To feel the renewed fire and precision of the band, listen to a
+              section of “Dystopia.”
+            </p>
+            <div class="player" data-title="Dystopia" data-album="Dystopia · 2016">
+              <audio controls preload="none" src="music/Dystopia.mp3"></audio>
+            </div>
+          </div>
+          <figure class="era__img">
+            <img src="images/band3.jpg" alt="Megadeth in the Dystopia era" loading="lazy" />
+            <figcaption>Dystopia era</figcaption>
+          </figure>
+        </article>
       </div>
 
-      <section class="band-containter">
-        <div class="band-item">
-          <h1>Megadeth – Thrash metal legend</h1>
-          <p>
-            Megadeth is one of the most influential and enduring bands in the
-            history of heavy metal. Formed in 1983 by guitarist and vocalist
-            Dave Mustaine after his departure from Metallica, Megadeth became
-            one of the pioneers of thrash metal, alongside bands like Slayer,
-            Anthrax, and Metallica.<br /><br />To get a sense of the band’s
-            distinctive sound and emotional depth, listen to a fragment of one
-            of their iconic tracks — “In My Darkest Hour.”
-          </p>
-
-          <audio controls>
-            <source src="music/Darkest.mp3" type="audio/mp3" />
-          </audio>
-        </div>
-
-        <div class="image-band-div">
-          <img src="images/band1.jpg" alt="img1" />
-        </div>
-      </section>
-
-      <section class="band-containter">
-        <div class="band-item">
-          <h1>Musical Style and Legacy</h1>
-          <p>
-            Known for their fast, complex guitar riffs, politically charged
-            lyrics, and technical precision, Megadeth helped shape the sound of
-            modern metal. Their 1990 album Rust in Peace is considered a
-            masterpiece of the genre, featuring iconic tracks like “Holy Wars...
-            The Punishment Due” and “Hangar 18.”<br /><br />
-            To experience the intensity and technical mastery that define this
-            era of Megadeth’s music, listen to a fragment of “Holy Wars... The
-            Punishment Due.”
-          </p>
-
-          <audio controls>
-            <source src="music/Holywars.mp3" type="audio/mp3" />
-          </audio>
-        </div>
-
-        <div class="image-band-div">
-          <img src="images/band2.jpg" alt="img2" />
+      <section class="discography" aria-label="Studio albums">
+        <h2 class="section-title reveal">Studio albums</h2>
+        <div class="marquee">
+          <ul class="marquee__track">
+            <li><b>1985</b> Killing Is My Business... and Business Is Good!</li>
+            <li><b>1986</b> Peace Sells... but Who's Buying?</li>
+            <li><b>1988</b> So Far, So Good... So What!</li>
+            <li><b>1990</b> Rust in Peace</li>
+            <li><b>1992</b> Countdown to Extinction</li>
+            <li><b>1994</b> Youthanasia</li>
+            <li><b>1997</b> Cryptic Writings</li>
+            <li><b>1999</b> Risk</li>
+            <li><b>2001</b> The World Needs a Hero</li>
+            <li><b>2004</b> The System Has Failed</li>
+            <li><b>2007</b> United Abominations</li>
+            <li><b>2009</b> Endgame</li>
+            <li><b>2011</b> Th1rt3en</li>
+            <li><b>2013</b> Super Collider</li>
+            <li><b>2016</b> Dystopia</li>
+            <li><b>2022</b> The Sick, the Dying... and the Dead!</li>
+          </ul>
         </div>
       </section>
 
-      <section class="band-containter">
-        <div class="band-item">
-          <h1>Countdown to Extinction – Power with Purpose</h1>
-          <p>
-            The 1992 release Countdown to Extinction became one of Megadeth’s
-            biggest commercial successes. With its sharp production and
-            thought-provoking lyrics about war, politics, and the environment,
-            the album solidified their place in mainstream metal history.<br />
-            To experience the energy and message behind this era, listen to a
-            piece of “Symphony of Destruction.”
-          </p>
-
-          <audio controls>
-            <source src="music/Symphony.mp3" type="audio/mp3" />
-          </audio>
-        </div>
-
-        <div class="image-band-div">
-          <img src="images/band5.jpg" alt="img3" />
-        </div>
-      </section>
-
-      <section class="band-containter">
-        <div class="band-item">
-          <h1>Youthanasia – A More Melodic Turn</h1>
-          <p>
-            Released in 1994, Youthanasia marked a shift toward a more melodic
-            and accessible sound while keeping Megadeth’s signature heaviness
-            intact. The album explored darker themes of social decay and
-            personal struggle, showing the band’s ability to evolve without
-            losing its edge.<br />
-            To hear this balance between aggression and melody, listen to a
-            fragment of “A Tout Le Monde.”
-          </p>
-
-          <audio controls>
-            <source src="music/Monde.mp3" type="audio/mp3" />
-          </audio>
-        </div>
-
-        <div class="image-band-div">
-          <img src="images/band4.jpg" alt="img4" />
-        </div>
-      </section>
-
-      <section class="band-containter">
-        <div class="band-item">
-          <h1>Dystopia – A Return to Form</h1>
-          <p>
-            With Dystopia (2016), Megadeth returned to their thrash metal roots,
-            blending technical precision with modern production. The album was
-            praised for its intensity and earned the band their first Grammy
-            Award. To feel the renewed fire and precision of the band, listen to
-            a section of “Dystopia.”
-          </p>
-
-          <audio controls>
-            <source src="music/Dystopia.mp3" type="audio/mp3" />
-          </audio>
-        </div>
-
-        <div class="image-band-div">
-          <img src="images/band3.jpg" alt="img5" />
-        </div>
-      </section>
-
-      <footer>Paweł Pochwalski</footer>
+      <footer class="footer">
+        <img class="footer__logo" src="images/logo1.png" alt="" />
+        <p>Fan page by Paweł Pochwalski · <span id="year">2026</span></p>
+        <button class="secrets-btn" id="secrets-btn" type="button">
+          <span aria-hidden="true">💀</span> <span id="secrets-count">0/10</span> secrets found
+        </button>
+      </footer>
     </main>
+
     <script src="index.js"></script>
   </body>
 </html>

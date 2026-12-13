@@ -1,59 +1,102 @@
 <!DOCTYPE html>
-<html lang="pl">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Megadeth fan page – gallery of album covers, band photos and a live video." />
+    <meta name="theme-color" content="#4f8dff" />
+    <title>Megadeth – Gallery</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☢️</text></svg>" />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
 
-  <body>
-    <main>
-      <div class="logo-and-time">
-        <div class="rect1"></div>
-        <div class="logo"><img src="images/logo1.png" alt="logo"/></div>
-        <div id="clock-container">
-          <div id="clock" style="color: rgb(255, 255, 255)">00:00:00</div>
+  <body class="theme-blue" data-page="gallery">
+    <a class="skip-link" href="#gallery">Skip to content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="topbar" id="topbar">
+      <button class="nuke" id="nuke" type="button" title="Do NOT press" aria-label="Do not press this button">
+        <img src="images/nuke.png" alt="" />
+      </button>
+
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
+        <a href="home.html">Home</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <button class="clock" id="clock" type="button" title="Local time">00:00:00</button>
+
+      <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navbar">
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <main id="main">
+      <section class="hero hero--short">
+        <div class="hero__bg" style="background-image: url(images/background_blue.webp)"></div>
+        <div class="hero__shade"></div>
+
+        <div class="hero__content">
+          <div class="glitch" style="--logo: url(images/logo1.png)">
+            <img class="hero__logo" src="images/logo1.png" alt="Megadeth" />
+          </div>
+          <h1 class="page-title">Gallery</h1>
+          <p class="hero__sub">Vic Rattlehead through the ages. Click any picture to enlarge it.</p>
         </div>
-      </div>
-      <div class="blue-vic">
-        <nav class="navbar">
-          <ul>
-            <li><a href="home.html">Home</a></li>
-            <li id="taken-li"><a href="gallery.html">Gallery</a></li>
-            <li><a href="contact.html">Contact</a></li>
-          </ul>
-        </nav>
-      </div>
 
-      <div class="gallery">
-        <img src="images/2.jpg" alt="img1" />
-        <img src="images/3.jpeg" class="t2x2" alt="img2" />
-        <img src="images/4.jpg" class="t1x2" alt="img3" />
-        <img src="images/5.png" alt="img3" />
-        <img src="images/6.webp" alt="img4" />
-        <img src="images/7.jpeg" alt="img5" />
-        <img src="images/8.webp" alt="img6" />
-        <img src="images/9.jpg" alt="img7" />
-        <img src="images/10.jpg" alt="img8" />
-        <img src="images/11.jpg" alt="img9" />
-        <img src="images/12.jpg" alt="img10" />
-        <img src="images/13.webp" alt="img11" />
-        <img src="images/14.webp" class="t2x2" alt="img12" />
-        <img src="images/15.jpg" alt="img13" />
-        <img src="images/band1.jpg" class="t2x2" alt="img14" />
-        <img src="images/band2.jpg" alt="img15" />
-        <img src="images/band3.jpg" alt="img16" />
-        <img src="images/band4.jpg" alt="img17" />
-      </div>
+        <a class="scroll-cue" href="#gallery" aria-label="Scroll down"><span></span></a>
+      </section>
 
-      <div id="video-div">
-        <video width="100%" controls>
-          <source src="videos/HolyWars.mp4" alt="video1" />
-        </video>
-      </div>
+      <section class="gallery" id="gallery" aria-label="Pictures">
+        <figure class="reveal"><img src="images/2.jpg" alt="Countdown to Extinction album cover" loading="lazy" /><figcaption>Countdown to Extinction · 1992</figcaption></figure>
+        <figure class="reveal t2x2"><img src="images/3.jpeg" alt="Warheads on Foreheads compilation cover" loading="lazy" /><figcaption>Warheads on Foreheads · 2019</figcaption></figure>
+        <figure class="reveal t1x2"><img src="images/4.jpg" alt="Th1rt3en album artwork" loading="lazy" /><figcaption>Th1rt3en · 2011</figcaption></figure>
+        <figure class="reveal"><img src="images/5.png" alt="Vic Rattlehead in a white suit, half in flames" loading="lazy" /><figcaption>Vic Rattlehead, on fire</figcaption></figure>
+        <figure class="reveal"><img src="images/6.webp" alt="Dystopia album cover" loading="lazy" /><figcaption>Dystopia · 2016</figcaption></figure>
+        <figure class="reveal"><img src="images/7.jpeg" alt="Death by Design cover" loading="lazy" /><figcaption>Death by Design · 2019</figcaption></figure>
+        <figure class="reveal"><img src="images/8.webp" alt="Cryptic Writings era artwork" loading="lazy" /><figcaption>Cryptic Writings artwork</figcaption></figure>
+        <figure class="reveal"><img src="images/9.jpg" alt="Killing Is My Business – The Final Kill cover" loading="lazy" /><figcaption>Killing Is My Business – The Final Kill</figcaption></figure>
+        <figure class="reveal"><img src="images/10.jpg" alt="Greatest Hits: Back to the Start cover" loading="lazy" /><figcaption>Greatest Hits: Back to the Start · 2005</figcaption></figure>
+        <figure class="reveal"><img src="images/11.jpg" alt="So Far, So Good... So What! album cover" loading="lazy" /><figcaption>So Far, So Good... So What! · 1988</figcaption></figure>
+        <figure class="reveal"><img src="images/12.jpg" alt="Peace Sells... but Who's Buying? album cover" loading="lazy" /><figcaption>Peace Sells... but Who's Buying? · 1986</figcaption></figure>
+        <figure class="reveal"><img src="images/13.webp" alt="No More Mr. Nice Guy single cover" loading="lazy" /><figcaption>No More Mr. Nice Guy · 1988</figcaption></figure>
+        <figure class="reveal t2x2"><img src="images/14.webp" alt="United Abominations album cover" loading="lazy" /><figcaption>United Abominations · 2007</figcaption></figure>
+        <figure class="reveal"><img src="images/15.jpg" alt="Endgame album cover" loading="lazy" /><figcaption>Endgame · 2009</figcaption></figure>
+        <figure class="reveal t2x2"><img src="images/band1.jpg" alt="Megadeth line-up in the mid-1980s" loading="lazy" /><figcaption>The early years</figcaption></figure>
+        <figure class="reveal"><img src="images/band2.jpg" alt="Megadeth in the Rust in Peace era" loading="lazy" /><figcaption>Rust in Peace line-up</figcaption></figure>
+        <figure class="reveal"><img src="images/band3.jpg" alt="Megadeth in the Dystopia era" loading="lazy" /><figcaption>Dystopia era</figcaption></figure>
+        <figure class="reveal"><img src="images/band4.jpg" alt="Megadeth in the mid-1990s" loading="lazy" /><figcaption>Youthanasia era</figcaption></figure>
+      </section>
 
-      <footer>Paweł Pochwalski</footer>
+      <section class="tv-section reveal" aria-labelledby="tv-title">
+        <h2 class="section-title" id="tv-title">Holy Wars... The Punishment Due</h2>
+        <div class="tv">
+          <div class="tv__screen">
+            <video controls preload="metadata" playsinline>
+              <source src="videos/HolyWars.mp4" type="video/mp4" />
+              Your browser does not support HTML video.
+            </video>
+            <div class="tv__scanlines" aria-hidden="true"></div>
+          </div>
+          <div class="tv__panel" aria-hidden="true">
+            <span class="tv__led"></span>
+            <span class="tv__brand">RATTLEHEAD-TRON 18</span>
+            <span class="tv__knob"></span><span class="tv__knob"></span>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <img class="footer__logo" src="images/logo1.png" alt="" />
+        <p>Fan page by Paweł Pochwalski · <span id="year">2026</span></p>
+        <button class="secrets-btn" id="secrets-btn" type="button">
+          <span aria-hidden="true">💀</span> <span id="secrets-count">0/10</span> secrets found
+        </button>
+      </footer>
     </main>
+
     <script src="index.js"></script>
   </body>
 </html>

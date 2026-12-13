@@ -1,8 +1,27 @@
-napisałem strone o jednym z moim ulubionych zespołów Megadeth, strona zawiera bardzo streszczoną historię zespołu i kilka fragmentów utowrów
+napisałem strone o jednym z moim ulubionych zespołów Megadeth, strona zawiera bardzo streszczoną historię zespołu i kilka fragmentów utworów
 w galerii jest kilka zdjęć i film, a w kontakcie formularz kontaktowy
 
 na ocene dodatkową:
--strona zawiera walidację danych w formularzu
--strona zawiera zegar
--strona jest responsywna (nic na siebie raczej nie nachodzi),
--strona posiada kolejny element js czyli easter egg ukryty w lewym górym rogu na stronie home. po kliknięciu 3 razy na obrazający się obrazek.
+- strona zawiera walidację danych w formularzu (komunikaty pod polami na bieżąco, licznik znaków, zamiast alert() są powiadomienia)
+- strona zawiera zegar
+- strona jest responsywna (na telefonie menu chowa się pod "hamburgerem", galeria i sekcje układają się w jedną/dwie kolumny)
+- własny odtwarzacz audio z wizualizatorem (canvas + Web Audio API), gra tylko jeden utwór naraz,
+  a gdy przewiniesz stronę, w rogu pojawia się pływający "Now playing"
+  (uwaga: prawdziwe spektrum działa, gdy strona jest otwarta przez serwer, np. Live Server;
+  przy otwarciu pliku z dysku wizualizator jest symulowany)
+- galeria z podglądem zdjęć (lightbox): strzałki na klawiaturze, Esc, przesuwanie palcem na telefonie
+- animacje przy przewijaniu, liczniki, efekt pisania tekstu, paralaksa tła, pasek postępu przewijania,
+  przycisk "do góry", przewijana lista albumów, "glitch" na logo
+- szanuje ustawienie systemowe "ogranicz animacje" (prefers-reduced-motion)
+
+easter eggi (postęp zapisuje się w localStorage, licznik "secrets found" jest w stopce, po kliknięciu pokazuje podpowiedzi):
+1. ikonka atomu w lewym górnym rogu - kliknij 3 razy -> odliczanie, wybuch i ekran "NO SIGNAL" (dowolny klawisz = restart)
+2. kliknij 5 razy w zegar -> tryb "Doomsday": odliczanie do północy
+3. kod Konami (↑ ↑ ↓ ↓ ← → ← → B A) -> deszcz czaszek
+4. wpisz na klawiaturze "megadeth" -> headbang
+5. wpisz "metallica" -> strona zostaje "wyrzucona z zespołu"
+6. wpisz "hangar" -> przylatuje UFO (Hangar 18)
+7. otwórz 18. zdjęcie w galerii
+8. przełącz się na inną kartę i wróć
+9. napisz w formularzu wiadomość zawierającą "peace sells" (a email z "mustaine" też daje inną odpowiedź)
+10. otwórz konsolę (F12) i wpisz vic()
